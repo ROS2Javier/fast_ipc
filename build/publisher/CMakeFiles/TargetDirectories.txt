@@ -1,0 +1,10 @@
+/home/user/ROS2AMR/javier/fast_ipc/build/publisher/CMakeFiles/uninstall.dir
+/home/user/ROS2AMR/javier/fast_ipc/build/publisher/CMakeFiles/publisher_uninstall.dir
+/home/user/ROS2AMR/javier/fast_ipc/build/publisher/CMakeFiles/publisher_component.dir
+/home/user/ROS2AMR/javier/fast_ipc/build/publisher/CMakeFiles/test.dir
+/home/user/ROS2AMR/javier/fast_ipc/build/publisher/CMakeFiles/edit_cache.dir
+/home/user/ROS2AMR/javier/fast_ipc/build/publisher/CMakeFiles/rebuild_cache.dir
+/home/user/ROS2AMR/javier/fast_ipc/build/publisher/CMakeFiles/list_install_components.dir
+/home/user/ROS2AMR/javier/fast_ipc/build/publisher/CMakeFiles/install.dir
+/home/user/ROS2AMR/javier/fast_ipc/build/publisher/CMakeFiles/install/local.dir
+/home/user/ROS2AMR/javier/fast_ipc/build/publisher/CMakeFiles/install/strip.dir

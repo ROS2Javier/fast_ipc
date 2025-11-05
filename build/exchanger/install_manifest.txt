@@ -1,0 +1,14 @@
+/home/user/ROS2AMR/javier/fast_ipc/install/exchanger/share/exchanger/launch//exchanger.launch
+/home/user/ROS2AMR/javier/fast_ipc/install/exchanger/share/ament_index/resource_index/package_run_dependencies/exchanger
+/home/user/ROS2AMR/javier/fast_ipc/install/exchanger/share/ament_index/resource_index/parent_prefix_path/exchanger
+/home/user/ROS2AMR/javier/fast_ipc/install/exchanger/share/exchanger/environment/ament_prefix_path.dsv
+/home/user/ROS2AMR/javier/fast_ipc/install/exchanger/share/exchanger/environment/path.dsv
+/home/user/ROS2AMR/javier/fast_ipc/install/exchanger/share/exchanger/local_setup.bash
+/home/user/ROS2AMR/javier/fast_ipc/install/exchanger/share/exchanger/local_setup.sh
+/home/user/ROS2AMR/javier/fast_ipc/install/exchanger/share/exchanger/local_setup.zsh
+/home/user/ROS2AMR/javier/fast_ipc/install/exchanger/share/exchanger/local_setup.dsv
+/home/user/ROS2AMR/javier/fast_ipc/install/exchanger/share/exchanger/package.dsv
+/home/user/ROS2AMR/javier/fast_ipc/install/exchanger/share/ament_index/resource_index/packages/exchanger
+/home/user/ROS2AMR/javier/fast_ipc/install/exchanger/share/exchanger/cmake/exchangerConfig.cmake
+/home/user/ROS2AMR/javier/fast_ipc/install/exchanger/share/exchanger/cmake/exchangerConfig-version.cmake
+/home/user/ROS2AMR/javier/fast_ipc/install/exchanger/share/exchanger/package.xml

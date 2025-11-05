@@ -1,0 +1,9 @@
+/home/user/ROS2AMR/javier/fast_ipc/build/exchanger/CMakeFiles/uninstall.dir
+/home/user/ROS2AMR/javier/fast_ipc/build/exchanger/CMakeFiles/exchanger_uninstall.dir
+/home/user/ROS2AMR/javier/fast_ipc/build/exchanger/CMakeFiles/test.dir
+/home/user/ROS2AMR/javier/fast_ipc/build/exchanger/CMakeFiles/edit_cache.dir
+/home/user/ROS2AMR/javier/fast_ipc/build/exchanger/CMakeFiles/rebuild_cache.dir
+/home/user/ROS2AMR/javier/fast_ipc/build/exchanger/CMakeFiles/list_install_components.dir
+/home/user/ROS2AMR/javier/fast_ipc/build/exchanger/CMakeFiles/install.dir
+/home/user/ROS2AMR/javier/fast_ipc/build/exchanger/CMakeFiles/install/local.dir
+/home/user/ROS2AMR/javier/fast_ipc/build/exchanger/CMakeFiles/install/strip.dir

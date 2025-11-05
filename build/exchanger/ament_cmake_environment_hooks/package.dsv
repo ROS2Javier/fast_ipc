@@ -1,0 +1,4 @@
+source;share/exchanger/local_setup.bash
+source;share/exchanger/local_setup.dsv
+source;share/exchanger/local_setup.sh
+source;share/exchanger/local_setup.zsh

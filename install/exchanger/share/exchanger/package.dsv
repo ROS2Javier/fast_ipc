@@ -1,0 +1,8 @@
+source;share/exchanger/hook/cmake_prefix_path.ps1
+source;share/exchanger/hook/cmake_prefix_path.dsv
+source;share/exchanger/hook/cmake_prefix_path.sh
+source;share/exchanger/local_setup.bash
+source;share/exchanger/local_setup.dsv
+source;share/exchanger/local_setup.ps1
+source;share/exchanger/local_setup.sh
+source;share/exchanger/local_setup.zsh

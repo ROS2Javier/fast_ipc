@@ -1,0 +1,9 @@
+[submodule "src/publisher"]
+	path = src/publisher
+	url = git@github.com:ROS2Javier/publisher.git
+[submodule "src/exchanger"]
+	path = src/exchanger
+	url = git@github.com:ROS2Javier/exchanger.git
+[submodule "src/subscriber"]
+	path = src/subscriber
+	url = git@github.com:ROS2Javier/subscriber.git

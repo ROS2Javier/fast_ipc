@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<launch>
+  <arg name="instance" default="roselito"/>
+  <include file="$(find-pkg-share publisher)/launch/publisher.launch">
+    <arg name="instance" value="$(var instance)"/>
+  </include>
+  <include file="$(find-pkg-share subscriber)/launch/subscriber.launch">
+    <arg name="instance" value="$(var instance)"/>
+    <arg name="standalone" value="true"/>
+  </include>
+</launch>
